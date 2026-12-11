@@ -12,18 +12,6 @@
       "rang": 1,
       "tier": "#1",
       "soort": "geselecteerd",
-      "naam": "Tectura Groep B.V. - Dakwerken & Renovaties",
-      "weergave": "Tectura Groep",
-      "bedrijfSlug": "tectura-groep-b-v-dakwerken-renovaties",
-      "gemeente": "Sint-Niklaas",
-      "badgeDonker": "https://cdn.jsdelivr.net/gh/Magicworx-be/keurwijzer-data/badges/dakwerkers-sint-niklaas/tectura-groep-b-v-dakwerken-renovaties--donker.png",
-      "badgeLicht": "https://cdn.jsdelivr.net/gh/Magicworx-be/keurwijzer-data/badges/dakwerkers-sint-niklaas/tectura-groep-b-v-dakwerken-renovaties--licht.png",
-      "landingsUrl": "https://keurwijzer.be/reviews-tectura-groep-b-v-sint-niklaas/"
-    },
-    {
-      "rang": 2,
-      "tier": "Top 3",
-      "soort": "geselecteerd",
       "naam": "KD Dak",
       "weergave": "KD Dak",
       "bedrijfSlug": "kd-dak",
@@ -33,7 +21,7 @@
       "landingsUrl": "https://keurwijzer.be/reviews-kd-dak-beveren-kruibeke-zwijndrecht/"
     },
     {
-      "rang": 3,
+      "rang": 2,
       "tier": "Top 3",
       "soort": "geselecteerd",
       "naam": "Boba Dakwerker Sint-Niklaas",
@@ -45,8 +33,8 @@
       "landingsUrl": "https://keurwijzer.be/reviews-boba-dakwerker-sint-niklaas-beveren-kruibeke-zwijndrecht/"
     },
     {
-      "rang": 4,
-      "tier": "Top 5",
+      "rang": 3,
+      "tier": "Top 3",
       "soort": "geselecteerd",
       "naam": "D&D Dakwerken",
       "weergave": "D&D Dakwerken",
@@ -57,7 +45,7 @@
       "landingsUrl": "https://keurwijzer.be/reviews-d-en-d-dakwerken-beveren-kruibeke-zwijndrecht/"
     },
     {
-      "rang": 5,
+      "rang": 4,
       "tier": "Top 5",
       "soort": "geselecteerd",
       "naam": "Dakwerken De Clerck - Dakteam",
@@ -69,8 +57,8 @@
       "landingsUrl": "https://keurwijzer.be/reviews-dakwerken-de-clerck-beveren-kruibeke-zwijndrecht/"
     },
     {
-      "rang": 6,
-      "tier": "Top 10",
+      "rang": 5,
+      "tier": "Top 5",
       "soort": "geselecteerd",
       "naam": "Skydak",
       "weergave": "Skydak",
@@ -81,7 +69,7 @@
       "landingsUrl": "https://keurwijzer.be/reviews-skydak-sint-niklaas/"
     },
     {
-      "rang": 7,
+      "rang": 6,
       "tier": "Top 10",
       "soort": "geselecteerd",
       "naam": "KDS dak en gevel",
@@ -93,7 +81,7 @@
       "landingsUrl": "https://keurwijzer.be/reviews-kds-dak-en-gevel-beveren-kruibeke-zwijndrecht/"
     },
     {
-      "rang": 8,
+      "rang": 7,
       "tier": "Top 10",
       "soort": "geselecteerd",
       "naam": "RVD dak-gevelwerken",
@@ -105,7 +93,7 @@
       "landingsUrl": "https://keurwijzer.be/reviews-rvd-dak-gevelwerken-stekene/"
     },
     {
-      "rang": 9,
+      "rang": 8,
       "tier": "Top 10",
       "soort": "geselecteerd",
       "naam": "Schrijn en dakwerken Rooms bv",
@@ -117,7 +105,7 @@
       "landingsUrl": "https://keurwijzer.be/reviews-schrijn-en-dakwerken-rooms-bv-lokeren/"
     },
     {
-      "rang": 10,
+      "rang": 9,
       "tier": "Top 10",
       "soort": "geselecteerd",
       "naam": "Plat dak EPDMshop Sint-Niklaas Stekene",
