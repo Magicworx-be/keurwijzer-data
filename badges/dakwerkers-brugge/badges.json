@@ -103,18 +103,6 @@
       "badgeDonker": "https://cdn.jsdelivr.net/gh/Magicworx-be/keurwijzer-data/badges/dakwerkers-brugge/dakwerken-vermeersch--donker.png",
       "badgeLicht": "https://cdn.jsdelivr.net/gh/Magicworx-be/keurwijzer-data/badges/dakwerkers-brugge/dakwerken-vermeersch--licht.png",
       "landingsUrl": "https://keurwijzer.be/reviews-dakwerken-vermeersch-brugge/"
-    },
-    {
-      "rang": 9,
-      "tier": "Top 10",
-      "soort": "geselecteerd",
-      "naam": "Dakwerken BS",
-      "weergave": "Dakwerken BS",
-      "bedrijfSlug": "dakwerken-bs",
-      "gemeente": "Oostkamp",
-      "badgeDonker": "https://cdn.jsdelivr.net/gh/Magicworx-be/keurwijzer-data/badges/dakwerkers-brugge/dakwerken-bs--donker.png",
-      "badgeLicht": "https://cdn.jsdelivr.net/gh/Magicworx-be/keurwijzer-data/badges/dakwerkers-brugge/dakwerken-bs--licht.png",
-      "landingsUrl": "https://keurwijzer.be/reviews-dakwerken-bs-oostkamp/"
     }
   ]
 }
